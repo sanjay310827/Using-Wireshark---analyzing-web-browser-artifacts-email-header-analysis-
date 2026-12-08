@@ -55,7 +55,13 @@ flowchart TD
 ```
 
 ## OUTPUT:
-Captured Web Activity and Email Header Information
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/32d6d228-b6b1-4b74-baa9-0f0cade7ff50" />
+
+<img width="1917" height="1024" alt="image" src="https://github.com/user-attachments/assets/d4c5dfd8-59ef-4774-ac77-fddb23304580" />
+
+<img width="1919" height="1018" alt="image" src="https://github.com/user-attachments/assets/23553fd3-98ed-4a09-958d-00d7f62f0cd4" />
+
+<img width="1919" height="1026" alt="image" src="https://github.com/user-attachments/assets/6dd3d226-0fad-43d5-9168-88194a79de1b" />
 
 ## RESULT:
 Web browser artifacts and email headers were successfully analyzed using Wireshark.
